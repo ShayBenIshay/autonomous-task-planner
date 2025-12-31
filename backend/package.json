@@ -1,0 +1,21 @@
+{
+  "name": "autonomous-task-planner-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Autonomous Task Planner",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "mongoose": "^8.0.3",
+    "openai": "^4.20.1"
+  }
+}
